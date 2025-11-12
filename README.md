@@ -84,8 +84,27 @@ As dependências estão descritas em `requirements.txt`, garantindo reprodutibil
 │   │   ├── Projeto Interdisciplinar Inteligência Artificial
 │   │   ├── Psicologia, Liderança e Soft Skills
 │   │   └── Sistemas Operacionais e Computação em Nuvem
+│   ├── Entrega 2/
+│   │   ├── Álgebra Linear, Vetores e Geometria Analítica/
+│   │   │   └── Relatorio_Entrega2.pdf
+│   │   ├── Inteligência Artificial e Aprendizagem de Máquina/
+│   │   │   └── Entrega2_IAML.ipynb
+│   │   ├── Psicologia, Liderança e Soft Skills/
+│   │   │   └── Entrega 02 - Psicologia, Liderança e Soft Skills-1.pdf
+│   │   └── Sistemas Operacionais e Computação em Nuvem/
+│   │       ├── Dockerfile
+│   │       ├── Entrega 2-Sistemas Operacionais-1.pdf
+│   │       ├── meu-nginx/
+│   │       │   ├── Dockerfile
+│   │       │   ├── Dockerfile.txt
+│   │       │   └── index.html
+│   │       └── python-app/
+│   │           ├── app.py
+│   │           ├── app0.py
+│   │           ├── Dockerfile
+│   │           └── wait-for-db.sh
+│   ├── Banner_PI_80x120 - Copiar2.pdf
 │   ├── Documento - Projeto de Extensão - COM Empresa.docx
-│   ├── Documento - Projeto de Extensão - SEM EMPRESA.docx
 │   └── README.md
 ├── imagens/
 │   ├── logo-laranja.png
@@ -109,7 +128,8 @@ As dependências estão descritas em `requirements.txt`, garantindo reprodutibil
 
 - **Bases semicolon** em `dados/brutos`, com campanhas, filas, clientes e pedidos.
 - **Kit de Dados Cannoli** (`Kit_Dados_Cannoli_FECAP.docx`): dicionário de dados, premissas e instruções de coleta.
-- **Documentos acadêmicos** em `documentos/Entrega 1` e modelos COM/SEM empresa para cada disciplina.
+- **Documentos acadêmicos** em `documentos/Entrega 1` e `documentos/Entrega 2`, com relatórios (`Relatorio_Entrega2.pdf`), notebooks (`Entrega2_IAML.ipynb`) e os exercícios de Docker/Deploy utilizados nas disciplinas.
+- **Materiais institucionais e de divulgação**: `documentos/Banner_PI_80x120 - Copiar2.pdf` e o `Documento - Projeto de Extensão - COM Empresa.docx`.
 - **Guia PI** (`PI_5CCOMP_202502_Versão_Aluno.pdf`): orientador oficial do Projeto Interdisciplinar 2025.
 
 Esses insumos sustentam o storytelling com clientes e o processo avaliativo dentro da FECAP.
